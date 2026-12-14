@@ -1,0 +1,34 @@
+priority,lead_id,first_name,last_name,email,phone,company,company_size,country,owner,lifecycle_stage,assigned_team,lead_score,customer_ltv,open_opp_value,latest_contract_end_date,routing_reason
+P1,L0154,Rohan,Das,rohan.das@zen-mobility-65.example.com,,Zen Mobility 65,25,India,,SQL,Inside Sales,85.0,0,0.0,,Sales Qualified (score 85.0 >= 60); company_size=25
+P1,L0145,Noah,Das,noah.das@blue-retail-12.example.com,,Blue Retail 12,40,United States,m.chen,SQL,Inside Sales,80.0,0,0.0,,Sales Qualified (score 80.0 >= 60); company_size=40
+P1,L0207,Zara,Khan,zara.khan@bright-retail-40.example.com,,Bright Retail 40,40,India,s.ali,SQL,Inside Sales,65.0,0,0.0,,Sales Qualified (score 65.0 >= 60); company_size=40
+P2,L0081,Omar,Iyer,omar.iyer@apex-studio-74.example.com,+91 9885986307,Apex Studio 74,,United Kingdom,k.dsouza,Opportunity,Inside Sales,90.0,0,48000.0,,"Open opportunity P00035 (Qualification, $48,000); company_size=unknown"
+P2,L0033,Isha,Rossi,isha.rossi@nova-finance-45.example.com,+91 9834347841,Nova Finance 45,12,India,,Opportunity,Inside Sales,85.0,0,48000.0,,"Open opportunity P00015 (Proposal, $48,000); company_size=12"
+P2,L0098,Zara,Nguyen,zara.nguyen@orbit-health-5.example.com,+91 9812694823,Orbit Health 5,150,United Kingdom,a.rao,Opportunity,Inside Sales,85.0,0,48000.0,,"Open opportunity P00041 (Qualification, $48,000); company_size=150"
+P2,L0222,Noah,Smith,noah.smith@apex-labs-73.example.com,,Apex Labs 73,25,United Kingdom,,Opportunity,Inside Sales,65.0,0,48000.0,,"Open opportunity P00091 (Qualification, $48,000); company_size=25"
+P2,L0122,Olivia,Silva,olivia.silva@blue-health-27.example.com,,Blue Health 27,80,India,,Opportunity,Inside Sales,82.5,0,30000.0,,"Open opportunity P00054 (Proposal, $30,000); company_size=80"
+P2,L0172,Rohan,Nguyen,rohan.nguyen@zen-health-97.example.com,,Zen Health 97,150,United States,m.chen,Opportunity,Inside Sales,80.0,0,30000.0,,"Open opportunity P00073 (Negotiation, $30,000); company_size=150"
+P2,L0158,Omar,Walker,omar.walker@zen-studio-12.example.com,+91 9836692577,Zen Studio 12,,United States,s.ali,Opportunity,Inside Sales,102.5,0,15000.0,,"Open opportunity P00069 (Proposal, $15,000); company_size=unknown"
+P2,L0124,Chloe,Brown,chloe.brown@cedar-studio-19.example.com,(426) 555-5140,Cedar Studio 19,40,United Arab Emirates,,Opportunity,Inside Sales,82.5,0,15000.0,,"Open opportunity P00056 (Qualification, $15,000); company_size=40"
+P2,L0239,Dev,Patel,dev.patel@pioneer-systems-54.example.com,,Pioneer Systems 54,,Germany,,Opportunity,Inside Sales,60.0,0,15000.0,,"Open opportunity P00098 (Negotiation, $15,000); company_size=unknown"
+P2,L0016,Ethan,Müller,ethan.muller@north-studio-98.example.com,,North Studio 98,40,United Arab Emirates,k.dsouza,Opportunity,Inside Sales,90.0,0,8000.0,,"Open opportunity P00005 (Proposal, $8,000); company_size=40"
+P2,L0036,Noah,Mehta,noah.mehta@north-labs-33.example.com,+91 9833286644,North Labs 33,80,United Kingdom,,Opportunity,Inside Sales,75.0,0,8000.0,,"Open opportunity P00017 (Qualification, $8,000); company_size=80"
+P3,L0136,Kabir,Lee,kabir.lee@zen-works-99.example.com,+91 9855588495,Zen Works 99,80,India,,SQL,Inside Sales,107.5,0,0.0,,Sales Qualified (score 107.5 >= 60); company_size=80
+P3,L0205,Arjun,Smith,arjun.smith@pioneer-retail-99.example.com,,Pioneer Retail 99,40,United States,a.rao,SQL,Inside Sales,102.5,0,0.0,,Sales Qualified (score 102.5 >= 60); company_size=40
+P3,L0009,Nina,Mehta,nina.mehta@nova-works-10.example.com,,Nova Works 10,150,India,s.ali,SQL,Inside Sales,100.0,0,0.0,,Sales Qualified (score 100.0 >= 60); company_size=150
+P3,L0108,Isha,Müller,isha.muller@blue-logistics-58.example.com,(979) 555-3762,Blue Logistics 58,150,India,,SQL,Inside Sales,100.0,0,0.0,,Sales Qualified (score 100.0 >= 60); company_size=150
+P3,L0179,Emma,Khan,emma.khan@nova-labs-18.example.com,(863) 555-1257,Nova Labs 18,12,United Kingdom,k.dsouza,SQL,Inside Sales,100.0,0,0.0,,Sales Qualified (score 100.0 >= 60); company_size=12
+P3,L0214,Emma,Rossi,emma.rossi@blue-works-76.example.com,,Blue Works 76,12,India,m.chen,SQL,Inside Sales,97.5,0,0.0,,Sales Qualified (score 97.5 >= 60); company_size=12
+P3,L0173,Maya,Das,maya.das@cedar-studio-15.example.com,,Cedar Studio 15,12,India,a.rao,SQL,Inside Sales,90.0,0,0.0,,Sales Qualified (score 90.0 >= 60); company_size=12
+P3,L0088,Arjun,Patel,arjun.patel@cedar-health-60.example.com,,Cedar Health 60,,United States,,SQL,Inside Sales,87.5,0,0.0,,Sales Qualified (score 87.5 >= 60); company_size=unknown
+P3,L0191,Zara,Das,zara.das@summit-systems-7.example.com,,Summit Systems 7,80,India,m.chen,SQL,Inside Sales,82.5,0,0.0,,Sales Qualified (score 82.5 >= 60); company_size=80
+P3,L0141,Emma,Fox,emma.fox@zen-foods-10.example.com,,Zen Foods 10,25,United States,m.chen,SQL,Inside Sales,80.0,0,0.0,,Sales Qualified (score 80.0 >= 60); company_size=25
+P3,L0213,Rohan,Fox,rohan.fox@apex-systems-42.example.com,(804) 555-1739,Apex Systems 42,12,United Arab Emirates,s.ali,SQL,Inside Sales,80.0,0,0.0,,Sales Qualified (score 80.0 >= 60); company_size=12
+P3,L0113,Hana,Lee,hana.lee@apex-mobility-4.example.com,,Apex Mobility 4,40,United States,a.rao,SQL,Inside Sales,72.5,0,0.0,,Sales Qualified (score 72.5 >= 60); company_size=40
+P3,L0190,Nina,Khan,nina.khan@summit-labs-82.example.com,(661) 555-7750,Summit Labs 82,150,India,,SQL,Inside Sales,72.5,0,0.0,,Sales Qualified (score 72.5 >= 60); company_size=150
+P3,L0227,Dev,Khan,dev.khan@summit-logistics-83.example.com,,Summit Logistics 83,150,India,a.rao,SQL,Inside Sales,72.5,0,0.0,,Sales Qualified (score 72.5 >= 60); company_size=150
+P3,L0012,Maya,Singh,maya.singh@summit-health-84.example.com,+91 9814164775,Summit Health 84,12,India,,SQL,Inside Sales,67.5,0,0.0,,Sales Qualified (score 67.5 >= 60); company_size=12
+P3,L0051,Zara,Brown,zara.brown@zen-finance-7.example.com,,Zen Finance 7,12,United Kingdom,,SQL,Inside Sales,67.0,0,0.0,,Sales Qualified (score 67.0 >= 60); company_size=12
+P3,L0060,Noah,Nguyen,noah.nguyen@apex-studio-57.example.com,+91 9837568520,Apex Studio 57,25,India,,SQL,Inside Sales,64.5,0,0.0,,Sales Qualified (score 64.5 >= 60); company_size=25
+P3,L0192,Zara,Garcia,zara.garcia@apex-retail-13.example.com,(404) 555-7152,Apex Retail 13,80,United Kingdom,k.dsouza,SQL,Inside Sales,64.5,0,0.0,,Sales Qualified (score 64.5 >= 60); company_size=80
+P3,L0209,Ethan,Iyer,ethan.iyer@bright-studio-1.example.com,,Bright Studio 1,25,United Kingdom,k.dsouza,SQL,Inside Sales,60.0,0,0.0,,Sales Qualified (score 60.0 >= 60); company_size=25

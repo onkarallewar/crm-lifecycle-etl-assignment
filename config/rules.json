@@ -1,0 +1,67 @@
+{
+  "rule_version": "v1.0.0",
+  "scoring": {
+    "activity_weights": {
+      "demo_request": 30,
+      "meeting": 25,
+      "call": 15,
+      "form_submit": 15,
+      "web_visit": 5,
+      "email_open": 3
+    },
+    "recency_multipliers": [
+      {"max_days": 30, "multiplier": 1.0},
+      {"max_days": 90, "multiplier": 0.5},
+      {"max_days": 99999, "multiplier": 0.25}
+    ]
+  },
+  "thresholds": {
+    "sql_score": 60,
+    "mql_score": 25,
+    "renewal_window_days": 60,
+    "renewal_urgent_days": 30,
+    "onboarding_window_days": 30,
+    "dormant_inactivity_days": 90,
+    "recent_demo_urgent_days": 7,
+    "enterprise_company_size": 250,
+    "enterprise_opp_amount": 50000
+  },
+  "country_map": {
+    "usa": "United States",
+    "us": "United States",
+    "u.s.": "United States",
+    "u.s.a.": "United States",
+    "united states": "United States",
+    "united states of america": "United States",
+    "uk": "United Kingdom",
+    "u.k.": "United Kingdom",
+    "united kingdom": "United Kingdom",
+    "great britain": "United Kingdom",
+    "gb": "United Kingdom",
+    "in": "India",
+    "ind": "India",
+    "india": "India",
+    "uae": "United Arab Emirates",
+    "u.a.e.": "United Arab Emirates",
+    "united arab emirates": "United Arab Emirates",
+    "de": "Germany",
+    "ger": "Germany",
+    "germany": "Germany",
+    "ca": "Canada",
+    "can": "Canada",
+    "canada": "Canada",
+    "au": "Australia",
+    "aus": "Australia",
+    "australia": "Australia",
+    "sg": "Singapore",
+    "singapore": "Singapore"
+  },
+  "lead_status_rank": {
+    "New": 1,
+    "Working": 2,
+    "Qualified": 3,
+    "Converted": 4,
+    "Lost": 2,
+    "Disqualified": 0
+  }
+}

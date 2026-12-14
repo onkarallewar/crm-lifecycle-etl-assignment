@@ -1,0 +1,95 @@
+priority,lead_id,first_name,last_name,email,phone,company,company_size,country,owner,lifecycle_stage,assigned_team,lead_score,customer_ltv,open_opp_value,latest_contract_end_date,routing_reason
+P3,L0105,Nina,Khan,nina.khan@bright-mobility-2.example.com,,Bright Mobility 2,80,United States,k.dsouza,MQL,Marketing Nurture,59.5,0,0.0,,Marketing Qualified (score 59.5 >= 25; below SQL threshold 60)
+P3,L0035,Liam,Müller,liam.muller@zen-foods-74.example.com,+91 9895918360,Zen Foods 74,400,India,s.ali,MQL,Marketing Nurture,58.5,0,0.0,,Marketing Qualified (score 58.5 >= 25; below SQL threshold 60)
+P3,L0079,Dev,Singh,dev.singh@zen-foods-22.example.com,+91 9828687800,Zen Foods 22,3000,United States,k.dsouza,MQL,Marketing Nurture,58.5,0,0.0,,Marketing Qualified (score 58.5 >= 25; below SQL threshold 60)
+P3,L0186,Omar,Lee,omar.lee@zen-logistics-66.example.com,+91 9874174787,Zen Logistics 66,650,United Kingdom,a.rao,MQL,Marketing Nurture,58.0,0,0.0,,Marketing Qualified (score 58.0 >= 25; below SQL threshold 60)
+P3,L0150,Sofia,Patel,sofia.patel@zen-foods-85.example.com,+91 9880574548,Zen Foods 85,650,India,,MQL,Marketing Nurture,56.0,0,0.0,,Marketing Qualified (score 56.0 >= 25; below SQL threshold 60)
+P3,L0220,Emma,Müller,emma.muller@cedar-health-21.example.com,,Cedar Health 21,150,United States,a.rao,MQL,Marketing Nurture,55.5,0,0.0,,Marketing Qualified (score 55.5 >= 25; below SQL threshold 60)
+P3,L0082,Zara,Kapoor,zara.kapoor@orbit-logistics-2.example.com,,Orbit Logistics 2,250,India,a.rao,MQL,Marketing Nurture,53.5,0,0.0,,Marketing Qualified (score 53.5 >= 25; below SQL threshold 60)
+P3,L0157,Omar,Brown,omar.brown@pioneer-retail-27.example.com,,Pioneer Retail 27,1200,India,,MQL,Marketing Nurture,53.5,0,0.0,,Marketing Qualified (score 53.5 >= 25; below SQL threshold 60)
+P3,L0117,Olivia,Costa,olivia.costa@zen-works-66.example.com,+91 9887652255,Zen Works 66,40,United Arab Emirates,s.ali,MQL,Marketing Nurture,53.0,0,0.0,,Marketing Qualified (score 53.0 >= 25; below SQL threshold 60)
+P3,L0096,Rohan,Roy,rohan.roy@north-finance-39.example.com,,North Finance 39,250,Germany,m.chen,MQL,Marketing Nurture,51.5,0,0.0,,Marketing Qualified (score 51.5 >= 25; below SQL threshold 60)
+P3,L0026,Dev,Iyer,dev.iyer@nova-logistics-85.example.com,,Nova Logistics 85,400,United States,k.dsouza,MQL,Marketing Nurture,49.5,0,0.0,,Marketing Qualified (score 49.5 >= 25; below SQL threshold 60)
+P3,L0044,Maya,Müller,maya.muller@nova-health-48.example.com,,Nova Health 48,400,United Kingdom,m.chen,MQL,Marketing Nurture,49.5,0,0.0,,Marketing Qualified (score 49.5 >= 25; below SQL threshold 60)
+P3,L0076,Rohan,Fox,rohan.fox@cedar-mobility-15.example.com,,Cedar Mobility 15,250,India,m.chen,MQL,Marketing Nurture,49.5,0,0.0,,Marketing Qualified (score 49.5 >= 25; below SQL threshold 60)
+P3,L0131,Emma,Khan,emma.khan@zen-health-23.example.com,+91 9892510102,Zen Health 23,650,India,a.rao,MQL,Marketing Nurture,48.5,0,0.0,,Marketing Qualified (score 48.5 >= 25; below SQL threshold 60)
+P3,L0003,Kabir,Silva,kabir.silva@cedar-studio-2.example.com,+91 9820099059,Cedar Studio 2,25,Germany,k.dsouza,MQL,Marketing Nurture,47.0,0,0.0,,Marketing Qualified (score 47.0 >= 25; below SQL threshold 60)
+P3,L0085,Emma,Costa,emma.costa@cedar-health-82.example.com,,Cedar Health 82,1200,Germany,,MQL,Marketing Nurture,46.5,0,0.0,,Marketing Qualified (score 46.5 >= 25; below SQL threshold 60)
+P3,L0112,Omar,Costa,omar.costa@north-health-98.example.com,,North Health 98,12,United Arab Emirates,m.chen,MQL,Marketing Nurture,45.5,0,0.0,,Marketing Qualified (score 45.5 >= 25; below SQL threshold 60)
+P3,L0023,Maya,Khan,maya.khan@pioneer-mobility-43.example.com,,Pioneer Mobility 43,,United Kingdom,k.dsouza,MQL,Marketing Nurture,44.0,0,0.0,,Marketing Qualified (score 44.0 >= 25; below SQL threshold 60)
+P3,L0074,Hana,Smith,hana.smith@north-retail-85.example.com,,North Retail 85,250,United Kingdom,a.rao,MQL,Marketing Nurture,43.0,0,0.0,,Marketing Qualified (score 43.0 >= 25; below SQL threshold 60)
+P3,L0126,Hana,Smith,hana.smith@nova-labs-69.example.com,+91 9845330756,Nova Labs 69,80,India,,MQL,Marketing Nurture,42.0,0,0.0,,Marketing Qualified (score 42.0 >= 25; below SQL threshold 60)
+P3,L0069,Olivia,Müller,olivia.muller@cedar-labs-89.example.com,+91 9877215278,Cedar Labs 89,25,India,,MQL,Marketing Nurture,40.5,0,0.0,,Marketing Qualified (score 40.5 >= 25; below SQL threshold 60)
+P3,L0143,Hana,Das,hana.das@zen-foods-68.example.com,(555) 555-8891,Zen Foods 68,1200,United States,m.chen,MQL,Marketing Nurture,40.5,0,0.0,,Marketing Qualified (score 40.5 >= 25; below SQL threshold 60)
+P3,L0053,Arjun,Silva,arjun.silva@orbit-mobility-39.example.com,+91 9812232974,Orbit Mobility 39,650,United States,a.rao,MQL,Marketing Nurture,38.5,0,0.0,,Marketing Qualified (score 38.5 >= 25; below SQL threshold 60)
+P3,L0070,Rohan,Müller,rohan.muller@apex-health-12.example.com,,Apex Health 12,12,India,,MQL,Marketing Nurture,37.0,0,0.0,,Marketing Qualified (score 37.0 >= 25; below SQL threshold 60)
+P4,L0189,Isha,Singh,isha.singh@pioneer-labs-57.example.com,+91 9888112812,Pioneer Labs 57,80,United Arab Emirates,a.rao,Subscriber,Marketing Nurture,13.0,0,0.0,,"Early-stage lead (score 13.0 < 25, created 2026-10-22)"
+P4,L0084,Noah,Lee,noah.lee@zen-foods-47.example.com,+91 9833188838,Zen Foods 47,,India,a.rao,Subscriber,Marketing Nurture,8.75,0,0.0,,"Early-stage lead (score 8.8 < 25, created 2026-01-10)"
+P4,L0027,Lucas,Nguyen,lucas.nguyen@nova-works-38.example.com,(679) 555-2233,Nova Works 38,250,United Kingdom,m.chen,Subscriber,Marketing Nurture,8.0,0,0.0,,"Early-stage lead (score 8.0 < 25, created 2026-09-01)"
+P4,L0059,Noah,Walker,noah.walker@bright-works-96.example.com,,Bright Works 96,3000,United States,,Subscriber,Marketing Nurture,8.0,0,0.0,,"Early-stage lead (score 8.0 < 25, created 2026-10-11)"
+P4,L0089,Aarav,Lee,aarav.lee@nova-health-27.example.com,+91 9841966313,Nova Health 27,1200,United States,k.dsouza,Subscriber,Marketing Nurture,8.0,0,0.0,,"Early-stage lead (score 8.0 < 25, created 2026-11-06)"
+P4,L0176,Omar,Brown,omar.brown@zen-foods-56.example.com,(757) 555-4869,Zen Foods 56,3000,United Arab Emirates,a.rao,Subscriber,Marketing Nurture,8.0,0,0.0,,"Early-stage lead (score 8.0 < 25, created 2026-09-10)"
+P4,L0010,Rohan,Costa,rohan.costa@pioneer-studio-78.example.com,,Pioneer Studio 78,80,United States,s.ali,Subscriber,Marketing Nurture,7.5,0,0.0,,"Early-stage lead (score 7.5 < 25, created 2026-08-17)"
+P4,L0047,Nina,Brown,nina.brown@north-labs-10.example.com,+91 9833173544,North Labs 10,650,United States,,Subscriber,Marketing Nurture,7.5,0,0.0,,"Early-stage lead (score 7.5 < 25, created 2026-11-03)"
+P4,L0057,Nina,Nguyen,nina.nguyen@nova-logistics-2.example.com,,Nova Logistics 2,150,Germany,k.dsouza,Subscriber,Marketing Nurture,7.5,0,0.0,,"Early-stage lead (score 7.5 < 25, created 2026-09-09)"
+P4,L0232,Noah,Mehta,noah.mehta@cedar-studio-25.example.com,(988) 555-8592,Cedar Studio 25,25,India,,Subscriber,Marketing Nurture,7.5,0,0.0,,"Early-stage lead (score 7.5 < 25, created 2026-10-23)"
+P4,L0046,Chloe,Das,chloe.das@north-mobility-18.example.com,,North Mobility 18,1200,India,s.ali,Subscriber,Marketing Nurture,6.5,0,0.0,,"Early-stage lead (score 6.5 < 25, created 2026-10-19)"
+P4,L0052,Noah,Brown,noah.brown@zen-studio-52.example.com,(246) 555-1637,Zen Studio 52,1200,Germany,,Subscriber,Marketing Nurture,6.5,0,0.0,,"Early-stage lead (score 6.5 < 25, created 2026-10-23)"
+P4,L0068,Dev,Walker,dev.walker@nova-logistics-10.example.com,(777) 555-1539,Nova Logistics 10,150,India,k.dsouza,Subscriber,Marketing Nurture,6.0,0,0.0,,"Early-stage lead (score 6.0 < 25, created 2026-08-28)"
+P4,L0114,Hana,Patel,hana.patel@blue-labs-65.example.com,,Blue Labs 65,650,United States,k.dsouza,Subscriber,Marketing Nurture,5.5,0,0.0,,"Early-stage lead (score 5.5 < 25, created 2026-09-08)"
+P4,L0219,Sofia,Silva,sofia.silva@summit-works-50.example.com,+91 9862744287,Summit Works 50,12,United States,s.ali,Subscriber,Marketing Nurture,5.5,0,0.0,,"Early-stage lead (score 5.5 < 25, created 2026-10-22)"
+P4,L0229,Maya,Kapoor,maya.kapoor@north-studio-55.example.com,,North Studio 55,400,Germany,,Subscriber,Marketing Nurture,5.5,0,0.0,,"Early-stage lead (score 5.5 < 25, created 2026-10-28)"
+P4,L0008,Arjun,Silva,arjun.silva@zen-finance-97.example.com,,Zen Finance 97,650,United Kingdom,s.ali,Subscriber,Marketing Nurture,5.0,0,0.0,,"Early-stage lead (score 5.0 < 25, created 2026-08-08)"
+P4,L0013,Ethan,Smith,ethan.smith@zen-retail-14.example.com,,Zen Retail 14,150,United States,,Subscriber,Marketing Nurture,5.0,0,0.0,,"Early-stage lead (score 5.0 < 25, created 2026-09-08)"
+P4,L0090,Rohan,Smith,rohan.smith@zen-mobility-8.example.com,,Zen Mobility 8,400,United Kingdom,m.chen,Subscriber,Marketing Nurture,5.0,0,0.0,,"Early-stage lead (score 5.0 < 25, created 2026-08-09)"
+P4,L0135,Olivia,Roy,olivia.roy@apex-finance-36.example.com,,Apex Finance 36,80,India,a.rao,Subscriber,Marketing Nurture,5.0,0,0.0,,"Early-stage lead (score 5.0 < 25, created 2026-09-08)"
+P4,L0140,Chloe,Fox,chloe.fox@summit-mobility-74.example.com,,Summit Mobility 74,1200,United Kingdom,,Subscriber,Marketing Nurture,5.0,0,0.0,,"Early-stage lead (score 5.0 < 25, created 2026-09-24)"
+P4,L0020,Dev,Costa,dev.costa@orbit-health-61.example.com,+91 9864807553,Orbit Health 61,250,United Kingdom,m.chen,Subscriber,Marketing Nurture,4.5,0,0.0,,"Early-stage lead (score 4.5 < 25, created 2026-09-09)"
+P4,L0080,Liam,Smith,liam.smith@cedar-studio-96.example.com,,Cedar Studio 96,150,India,,Subscriber,Marketing Nurture,4.5,0,0.0,,"Early-stage lead (score 4.5 < 25, created 2026-09-14)"
+P4,L0095,Aarav,Kapoor,aarav.kapoor@orbit-logistics-43.example.com,(333) 555-6582,Orbit Logistics 43,3000,India,,Subscriber,Marketing Nurture,4.5,0,0.0,,"Early-stage lead (score 4.5 < 25, created 2026-10-24)"
+P4,L0107,Dev,Roy,dev.roy@zen-health-61.example.com,,Zen Health 61,80,India,s.ali,Subscriber,Marketing Nurture,4.5,0,0.0,,"Early-stage lead (score 4.5 < 25, created 2026-09-29)"
+P4,L0125,Noah,Roy,noah.roy@zen-finance-41.example.com,(204) 555-6131,Zen Finance 41,400,United Kingdom,k.dsouza,Subscriber,Marketing Nurture,4.5,0,0.0,,"Early-stage lead (score 4.5 < 25, created 2026-09-26)"
+P4,L0156,Kabir,Fox,kabir.fox@bright-works-6.example.com,(901) 555-7124,Bright Works 6,80,India,k.dsouza,Subscriber,Marketing Nurture,4.5,0,0.0,,"Early-stage lead (score 4.5 < 25, created 2026-11-05)"
+P4,L0184,Sofia,Garcia,sofia.garcia@north-mobility-17.example.com,+91 9898099795,North Mobility 17,400,United States,a.rao,Subscriber,Marketing Nurture,4.0,0,0.0,,"Early-stage lead (score 4.0 < 25, created 2026-08-19)"
+P4,L0017,Maya,Rossi,maya.rossi@orbit-health-9.example.com,(275) 555-1878,Orbit Health 9,400,United States,a.rao,Subscriber,Marketing Nurture,3.0,0,0.0,,"Early-stage lead (score 3.0 < 25, created 2026-10-11)"
+P4,L0071,Dev,Kapoor,dev.kapoor@bright-foods-22.example.com,,Bright Foods 22,40,United Kingdom,m.chen,Subscriber,Marketing Nurture,3.0,0,0.0,,"Early-stage lead (score 3.0 < 25, created 2026-09-19)"
+P4,L0120,Hana,Patel,hana.patel@zen-systems-63.example.com,,Zen Systems 63,3000,Germany,k.dsouza,Subscriber,Marketing Nurture,3.0,0,0.0,,"Early-stage lead (score 3.0 < 25, created 2026-09-08)"
+P4,L0163,Arjun,Patel,arjun.patel@summit-systems-57.example.com,(492) 555-8558,Summit Systems 57,400,India,k.dsouza,Subscriber,Marketing Nurture,3.0,0,0.0,,"Early-stage lead (score 3.0 < 25, created 2026-09-06)"
+P4,L0166,Olivia,Rossi,olivia.rossi@zen-studio-27.example.com,,Zen Studio 27,,United Arab Emirates,m.chen,Subscriber,Marketing Nurture,3.0,0,0.0,,"Early-stage lead (score 3.0 < 25, created 2026-08-26)"
+P4,L0169,Sofia,Brown,sofia.brown@zen-foods-53.example.com,+91 9854800838,Zen Foods 53,12,United States,m.chen,Subscriber,Marketing Nurture,3.0,0,0.0,,"Early-stage lead (score 3.0 < 25, created 2026-11-03)"
+P4,L0177,Hana,Lee,hana.lee@apex-works-83.example.com,+91 9822151134,Apex Works 83,12,India,m.chen,Subscriber,Marketing Nurture,3.0,0,0.0,,"Early-stage lead (score 3.0 < 25, created 2026-09-04)"
+P4,L0045,Lucas,Patel,lucas.patel@north-foods-47.example.com,,North Foods 47,,United States,m.chen,Subscriber,Marketing Nurture,2.5,0,0.0,,"Early-stage lead (score 2.5 < 25, created 2026-08-21)"
+P4,L0132,Aarav,Sharma,aarav.sharma@zen-studio-16.example.com,,Zen Studio 16,1200,India,,Subscriber,Marketing Nurture,2.5,0,0.0,,"Early-stage lead (score 2.5 < 25, created 2026-08-20)"
+P4,L0160,Arjun,Khan,arjun.khan@cedar-labs-84.example.com,+91 9831212832,Cedar Labs 84,3000,India,s.ali,Subscriber,Marketing Nurture,2.5,0,0.0,,"Early-stage lead (score 2.5 < 25, created 2026-10-02)"
+P4,L0161,Lucas,Khan,lucas.khan@summit-health-17.example.com,(980) 555-5372,Summit Health 17,40,India,,Subscriber,Marketing Nurture,2.5,0,0.0,,"Early-stage lead (score 2.5 < 25, created 2026-11-01)"
+P4,L0204,Chloe,Kapoor,chloe.kapoor@zen-logistics-34.example.com,,Zen Logistics 34,40,India,a.rao,Subscriber,Marketing Nurture,2.5,0,0.0,,"Early-stage lead (score 2.5 < 25, created 2026-10-22)"
+P4,L0091,Isha,Das,isha.das@orbit-finance-53.example.com,,Orbit Finance 53,25,India,,Subscriber,Marketing Nurture,1.5,0,0.0,,"Early-stage lead (score 1.5 < 25, created 2026-10-22)"
+P4,L0170,Dev,Fox,dev.fox@blue-labs-25.example.com,,Blue Labs 25,250,India,,Subscriber,Marketing Nurture,1.5,0,0.0,,"Early-stage lead (score 1.5 < 25, created 2026-10-23)"
+P4,L0002,Priya,Fox,priya.fox@summit-finance-27.example.com,+91 9877834855,Summit Finance 27,150,United States,m.chen,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-11-11)"
+P4,L0004,Omar,Costa,omar.costa@summit-systems-21.example.com,(239) 555-8711,Summit Systems 21,25,United States,k.dsouza,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-13)"
+P4,L0011,Liam,Costa,liam.costa@bright-works-24.example.com,(588) 555-6363,Bright Works 24,12,United Kingdom,m.chen,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-19)"
+P4,L0014,Kabir,Khan,kabir.khan@cedar-labs-94.example.com,,Cedar Labs 94,1200,United Arab Emirates,k.dsouza,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-01)"
+P4,L0024,Priya,Sharma,priya.sharma@blue-finance-8.example.com,(583) 555-8056,Blue Finance 8,150,United Arab Emirates,k.dsouza,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-19)"
+P4,L0028,Kabir,Singh,kabir.singh@nova-mobility-49.example.com,,Nova Mobility 49,,United States,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-14)"
+P4,L0042,Chloe,Mehta,chloe.mehta@north-mobility-95.example.com,,North Mobility 95,250,United Kingdom,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-11)"
+P4,L0043,Maya,Iyer,maya.iyer@summit-logistics-26.example.com,,Summit Logistics 26,12,United Kingdom,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-11-07)"
+P4,L0067,Maya,Smith,maya.smith@cedar-foods-49.example.com,(257) 555-1154,Cedar Foods 49,1200,United States,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-30)"
+P4,L0086,Lucas,Garcia,lucas.garcia@blue-finance-55.example.com,+91 9880310522,Blue Finance 55,150,United States,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-09)"
+P4,L0101,Arjun,Roy,arjun.roy@pioneer-mobility-87.example.com,(323) 555-8357,Pioneer Mobility 87,3000,United States,k.dsouza,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-18)"
+P4,L0127,Arjun,Khan,arjun.khan@orbit-labs-23.example.com,,Orbit Labs 23,3000,United States,k.dsouza,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-10)"
+P4,L0137,Isha,Brown,isha.brown@orbit-retail-31.example.com,(411) 555-4755,Orbit Retail 31,80,United States,a.rao,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-29)"
+P4,L0146,Kabir,Mehta,kabir.mehta@blue-retail-59.example.com,,Blue Retail 59,25,United States,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-08-23)"
+P4,L0149,Ethan,Kapoor,ethan.kapoor@orbit-studio-20.example.com,,Orbit Studio 20,3000,India,k.dsouza,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-26)"
+P4,L0155,Lucas,Costa,lucas.costa@apex-mobility-12.example.com,,Apex Mobility 12,25,United Arab Emirates,m.chen,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-11-08)"
+P4,L0159,Hana,Mehta,hana.mehta@cedar-retail-74.example.com,,Cedar Retail 74,40,India,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-03)"
+P4,L0167,Hana,Roy,hana.roy@pioneer-labs-59.example.com,,Pioneer Labs 59,3000,India,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-18)"
+P4,L0188,Liam,Brown,liam.brown@cedar-finance-95.example.com,(323) 555-9943,Cedar Finance 95,400,India,m.chen,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-20)"
+P4,L0193,Isha,Roy,isha.roy@pioneer-retail-12.example.com,,Pioneer Retail 12,400,India,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-18)"
+P4,L0198,Dev,Kapoor,dev.kapoor@pioneer-works-59.example.com,(335) 555-6021,Pioneer Works 59,150,United Kingdom,a.rao,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-06)"
+P4,L0206,Sofia,Costa,sofia.costa@orbit-health-15.example.com,,Orbit Health 15,40,United Kingdom,m.chen,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-06)"
+P4,L0208,Chloe,Sharma,chloe.sharma@north-labs-96.example.com,(556) 555-6770,North Labs 96,150,United Arab Emirates,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-08)"
+P4,L0225,Emma,Garcia,emma.garcia@orbit-logistics-57.example.com,,Orbit Logistics 57,250,India,a.rao,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-28)"
+P4,L0231,Hana,Walker,hana.walker@nova-mobility-79.example.com,(509) 555-2435,Nova Mobility 79,250,India,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-11-09)"
+P4,L0235,Olivia,Rossi,olivia.rossi@bright-studio-78.example.com,+91 9816767531,Bright Studio 78,25,United Arab Emirates,,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-29)"
+P4,L0236,Sofia,Brown,sofia.brown@apex-labs-94.example.com,,Apex Labs 94,150,India,m.chen,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-09-26)"
+P4,L0238,Emma,Das,emma.das@pioneer-finance-4.example.com,+91 9829539994,Pioneer Finance 4,650,United Kingdom,s.ali,Subscriber,Marketing Nurture,0.0,0,0.0,,"Early-stage lead (score 0.0 < 25, created 2026-10-21)"

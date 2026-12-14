@@ -1,0 +1,18 @@
+priority,lead_id,first_name,last_name,email,phone,company,company_size,country,owner,lifecycle_stage,assigned_team,lead_score,customer_ltv,open_opp_value,latest_contract_end_date,routing_reason
+P4,L0134,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,12,Germany,k.dsouza,Lost,Reactivation,19.25,0,0.0,,Closed Lost opportunity (P00060) with no active deal; routed to Reactivation
+P4,L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,,Nova Finance 35,150,United States,,Lost,Reactivation,11.25,0,0.0,,Closed Lost opportunity (P00078) with no active deal; routed to Reactivation
+P4,L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,+91 9865938669,Blue Logistics 89,25,India,,Lost,Reactivation,10.0,0,0.0,,Closed Lost opportunity (P00048) with no active deal; routed to Reactivation
+P4,L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,40,United States,s.ali,Lost,Reactivation,5.0,0,0.0,,Lead status is Lost with no open opportunity; routed to Reactivation
+P4,L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,(899) 555-9835,Cedar Works 49,400,India,s.ali,Lost,Reactivation,3.75,0,0.0,,Closed Lost opportunity (P00027) with no active deal; routed to Reactivation
+P4,L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,,Zen Labs 30,650,United States,k.dsouza,Lost,Reactivation,2.5,0,0.0,,Closed Lost opportunity (P00010) with no active deal; routed to Reactivation
+P4,L0194,Zara,Roy,zara.roy@bright-mobility-1.example.com,+91 9815935671,Bright Mobility 1,400,United Kingdom,a.rao,Dormant,Reactivation,2.5,0,0.0,,No activity in 136d (>90d) and score 2.5
+P4,L0007,Nina,Fox,nina.fox@north-works-54.example.com,,North Works 54,3000,India,a.rao,Dormant,Reactivation,2.0,0,0.0,,No activity in 257d (>90d) and score 2.0
+P4,L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,,Zen Works 95,12,Germany,k.dsouza,Dormant,Reactivation,2.0,0,0.0,,No activity in 265d (>90d) and score 2.0
+P4,L0077,Omar,Das,omar.das@zen-logistics-46.example.com,,Zen Logistics 46,12,United Kingdom,s.ali,Dormant,Reactivation,2.0,0,0.0,,No activity in 215d (>90d) and score 2.0
+P4,L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,+91 9816232730,Apex Foods 61,650,United States,m.chen,Dormant,Reactivation,1.25,0,0.0,,No activity in 323d (>90d) and score 1.2
+P4,L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,(748) 555-1306,Nova Mobility 93,250,United States,m.chen,Dormant,Reactivation,1.25,0,0.0,,No activity in 322d (>90d) and score 1.2
+P4,L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,,Bright Mobility 77,25,United States,s.ali,Dormant,Reactivation,1.25,0,0.0,,No activity in 269d (>90d) and score 1.2
+P4,L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,150,United Arab Emirates,a.rao,Lost,Reactivation,1.25,0,0.0,,Lead status is Lost with no open opportunity; routed to Reactivation
+P4,L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,+91 9814809280,Blue Health 52,400,United Arab Emirates,,Dormant,Reactivation,0.75,0,0.0,,No activity in 363d (>90d) and score 0.8
+P4,L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,(383) 555-8433,Cedar Foods 42,650,United States,,Dormant,Reactivation,0.75,0,0.0,,No activity in 193d (>90d) and score 0.8
+P4,L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,,Summit Works 44,150,United States,k.dsouza,Dormant,Reactivation,0.75,0,0.0,,No activity in 345d (>90d) and score 0.8
