@@ -1,7 +1,7 @@
 -- ============================================================================
 -- Part C: CRM Lifecycle Warehouse Analytics (as_of_date = 2026-11-16)
 -- Database: output/crm_warehouse.db (SQLite)
--- Run with: sqlite3 -header -column output/crm_warehouse.db < sql/analytics.sql
+-- Run with: python -m src.run_analytics
 -- ============================================================================
 
 -- ----------------------------------------------------------------------------
